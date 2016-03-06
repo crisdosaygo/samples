@@ -1,5 +1,7 @@
 AA
 AAH
+AFRICAN
+ESKIMO
 WELLCONNECTED
 AAHED
 AAHING
@@ -726672,6 +726674,7 @@ zygomorphous
 zygomorphy
 zygomycete
 zygomycetes
+eskimo
 zygomycetous
 zygomycota
 zygon
@@ -726776,4 +726779,3 @@ zythum
 zythums
 zyzzyva
 zyzzyvas
-
